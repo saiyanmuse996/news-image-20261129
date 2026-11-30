@@ -10,7 +10,7 @@ make.fun news-image round `news-image-20261129` ($100, top 50 paid).
 masthead + red ticker + numbers bar up top, 3 hero cards with tall illustrated
 scenes, 9 small cards with mini-landscape scenes, region pills, UTC timeline,
 navy world map with 12 numbered pins, "ALSO ON SUNDAY" 13–47, DATE CHECK box
-(IN / LEFT OUT / NOT YET), OFFICIAL/CONFIRMED/REPORTED/CLAIM legend. v2
+(IN / LEFT OUT / NOT YET), OFFICIAL/CONFIRMED/REPORTED/CLAIM legend. v3
 promotes Ebola (6,025 dead) and the Myanmar wedding strike (21 dead) to
 pictured cards; Kohlu and Kordofan move to ALSO. Every story verified against
 wire reporting on 2026-11-30; stories that happened on Saturday are flagged
