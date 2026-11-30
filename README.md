@@ -1,5 +1,9 @@
 # Sunday 29 November 2026 — The World in One Day
 
+[![make.fun · news-image-20261129](https://make.fun/badge/news-image-20261129.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![rank](https://make.fun/badge/news-image-20261129/saiyanmuse996/news-image-20261129/rank.svg)](https://make.fun/bounty/news-image-20261129/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+[![reward](https://make.fun/badge/news-image-20261129/saiyanmuse996/news-image-20261129/reward.svg)](https://make.fun/bounty/news-image-20261129?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261129)
+
 make.fun news-image round `news-image-20261129` ($100, top 50 paid).
 
 46 dated stories, 12 regions, 13 drawn scenes. Winner-formula broadsheet:
